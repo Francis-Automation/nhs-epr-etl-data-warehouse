@@ -1,0 +1,4 @@
+Spell_ID,NHS_Number,Surname,First_Name,DOB,Gender,Postcode_Outward,Specialty_Code,Specialty_Name,Admission_Date,Discharge_Date,Admission_Method,Discharge_Outcome,Length_Of_Stay_Days
+SPL-9001,943-476-5919,OKAFOR,Chinedu,1988-04-12,Male,M14,CARD,Cardiology,2026-11-01,2026-11-04,Elective,Discharged Home,3.0
+SPL-9005,831-552-9011,JONES,David,1952-12-04,Male,SG1,CARD,Cardiology,2026-11-06,2026-11-02,Emergency,Discharged Home,-4.0
+SPL-9007,,UNKNOWN,Walk-In,1980-01-01,Male,AL10,GENM,General Medicine,2026-11-08,2026-11-09,Emergency,Discharged Home,1.0
